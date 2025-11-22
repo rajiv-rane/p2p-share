@@ -1,0 +1,58 @@
+# dependencies
+node_modules/
+.pnpm/
+.next/
+out/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+.claude/
+
+
+# test coverage
+coverage/
+
+# misc
+*.log
+*.tgz
+
+# vercel/Netlify
+.vercel/
+.netlify/
+
+# TypeScript
+*.tsbuildinfo
+
+# SvelteKit/Next.js
+.svelte-kit/
+
+# local data
+*.local
+
+# output
+*.out
+
+CLAUDE.md
+TESTING.md
+start.sh
+FUTURE_ENHANCEMENTS.md
+RENDER_DEPLOYMENT.md

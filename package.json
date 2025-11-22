@@ -1,0 +1,33 @@
+{
+  "name": "hikari-beam",
+  "version": "1.0.0",
+  "description": "P2P file sharing application",
+  "scripts": {
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.0",
+    "socket.io": "^4.7.5"
+  },
+  "keywords": [
+    "p2p",
+    "file-sharing",
+    "webrtc"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": "18.x"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.6"
+  },
+  "lint-staged": {
+    "p2p-share/**/*.{js,jsx,ts,tsx}": [
+      "cd p2p-share && npm run lint --fix",
+      "cd p2p-share && npm run type-check"
+    ]
+  }
+}
